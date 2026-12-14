@@ -2,12 +2,12 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  cacheComponents: true,
+  cacheComponents: false,
   typescript: {
     ignoreBuildErrors: true,
   },
-  
-  partialPrefetching: true,
+
+  partialPrefetching: false,
   turbopack: {
     rules: {
       "*.css": {
